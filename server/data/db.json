@@ -1,0 +1,3519 @@
+{
+  "meta": {
+    "seededAt": "2026-12-30T08:00:00.000Z",
+    "isSampleDataset": true
+  },
+  "users": [
+    {
+      "id": "farmer-1",
+      "role": "farmer",
+      "fullName": "Ramesh Reddy",
+      "email": "ramesh.farmer@demo.local",
+      "phone": "98480 11223",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Chittoor",
+        "city": "Madanapalle"
+      },
+      "bio": "Sample farmer profile cultivating irrigated tomatoes, chillies, and groundnuts for over 12 years.",
+      "farmSize": "6 Acres",
+      "isSample": true,
+      "createdAt": "2026-11-10T09:00:00.000Z"
+    },
+    {
+      "id": "farmer-2",
+      "role": "farmer",
+      "fullName": "Lakshmi Devi",
+      "email": "lakshmi.farmer@demo.local",
+      "phone": "98660 22334",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Guntur",
+        "city": "Guntur"
+      },
+      "bio": "Family-run farm focusing on sun-dried Guntur chillies and fresh vegetables.",
+      "farmSize": "8 Acres",
+      "isSample": true,
+      "createdAt": "2026-11-12T10:30:00.000Z"
+    },
+    {
+      "id": "farmer-3",
+      "role": "farmer",
+      "fullName": "Suresh Patil",
+      "email": "suresh.farmer@demo.local",
+      "phone": "98220 33445",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Nashik",
+        "city": "Lasalgaon"
+      },
+      "bio": "Specializing in red storage onions and table potatoes with clean sorting.",
+      "farmSize": "11 Acres",
+      "isSample": true,
+      "createdAt": "2026-11-15T07:45:00.000Z"
+    },
+    {
+      "id": "farmer-4",
+      "role": "farmer",
+      "fullName": "Kavitha Rao",
+      "email": "kavitha.farmer@demo.local",
+      "phone": "99490 44556",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Telangana",
+        "district": "Warangal",
+        "city": "Warangal"
+      },
+      "bio": "Paddy and maize grower committed to fair grading and transparent weights.",
+      "farmSize": "14 Acres",
+      "isSample": true,
+      "createdAt": "2026-11-18T11:20:00.000Z"
+    },
+    {
+      "id": "farmer-5",
+      "role": "farmer",
+      "fullName": "Mahesh Gowda",
+      "email": "mahesh.farmer@demo.local",
+      "phone": "99001 55667",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Karnataka",
+        "district": "Kolar",
+        "city": "Kolar"
+      },
+      "bio": "Grows firm hybrid tomatoes and baby potatoes near Kolar mandi corridor.",
+      "farmSize": "5 Acres",
+      "isSample": true,
+      "createdAt": "2026-11-20T06:50:00.000Z"
+    },
+    {
+      "id": "farmer-6",
+      "role": "farmer",
+      "fullName": "Anitha Krishnan",
+      "email": "anitha.farmer@demo.local",
+      "phone": "98401 66778",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Erode",
+        "city": "Erode"
+      },
+      "bio": "Cultivates groundnuts, maize, and paddy with careful moisture control.",
+      "farmSize": "9 Acres",
+      "isSample": true,
+      "createdAt": "2026-11-22T08:15:00.000Z"
+    },
+    {
+      "id": "farmer-7",
+      "role": "farmer",
+      "fullName": "Venkatesh Naidu",
+      "email": "vizag.farmer@demo.local",
+      "phone": "94401 77112",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Visakhapatnam"
+      },
+      "bio": "North Coastal AP sample farmer growing fresh tomatoes, onions, and paddy near Vizag.",
+      "farmSize": "7 Acres",
+      "isSample": true,
+      "createdAt": "2026-11-24T08:30:00.000Z"
+    },
+    {
+      "id": "farmer-8",
+      "role": "farmer",
+      "fullName": "Padma Kumari",
+      "email": "vizianagaram.farmer@demo.local",
+      "phone": "94402 88223",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vizianagaram",
+        "city": "Vizianagaram"
+      },
+      "bio": "Sample farmer from Vizianagaram supplying red onions, maize, and tomatoes.",
+      "farmSize": "6 Acres",
+      "isSample": true,
+      "createdAt": "2026-11-25T09:00:00.000Z"
+    },
+    {
+      "id": "farmer-9",
+      "role": "farmer",
+      "fullName": "Srinivas Rao",
+      "email": "srikakulam.farmer@demo.local",
+      "phone": "94403 99334",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Srikakulam",
+        "city": "Srikakulam"
+      },
+      "bio": "Sample farmer from Srikakulam growing Sona Masoori rice and fresh vegetables.",
+      "farmSize": "10 Acres",
+      "isSample": true,
+      "createdAt": "2026-11-26T09:30:00.000Z"
+    },
+    {
+      "id": "buyer-1",
+      "role": "buyer",
+      "fullName": "Priya Nair",
+      "companyName": "FreshHarvest Foods Pvt Ltd (Sample)",
+      "businessCategory": "Food-processing industry",
+      "email": "buyer@demo.local",
+      "phone": "90001 77889",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "city": "Hyderabad"
+      },
+      "cropsCommonlyPurchased": [
+        "Tomatoes",
+        "Onions",
+        "Chillies"
+      ],
+      "companyDescription": "Sample food-processing company sourcing fresh tomatoes, onions, and chillies directly from farmers for sauces and dehydrated mixes.",
+      "isSample": true,
+      "createdAt": "2026-11-08T10:00:00.000Z"
+    },
+    {
+      "id": "buyer-2",
+      "role": "buyer",
+      "fullName": "Arjun Deshmukh",
+      "companyName": "GreenBasket Supermarkets (Sample)",
+      "businessCategory": "Supermarket chain",
+      "email": "greenbasket@demo.local",
+      "phone": "90002 88990",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Karnataka",
+        "district": "Bengaluru",
+        "city": "Bengaluru"
+      },
+      "cropsCommonlyPurchased": [
+        "Tomatoes",
+        "Potatoes",
+        "Onions"
+      ],
+      "companyDescription": "Sample regional retail chain procuring sorted Grade A fresh vegetables on a weekly schedule.",
+      "isSample": true,
+      "createdAt": "2026-11-11T12:00:00.000Z"
+    },
+    {
+      "id": "buyer-3",
+      "role": "buyer",
+      "fullName": "Vikram Sharma",
+      "companyName": "Deccan Agro Traders (Sample)",
+      "businessCategory": "Wholesale trader",
+      "email": "deccan@demo.local",
+      "phone": "90003 99001",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vijayawada",
+        "city": "Vijayawada"
+      },
+      "cropsCommonlyPurchased": [
+        "Rice",
+        "Maize",
+        "Groundnuts",
+        "Chillies"
+      ],
+      "companyDescription": "Sample wholesale trading house buying dry grains, pulses, and oilseeds from AP and Telangana.",
+      "isSample": true,
+      "createdAt": "2026-11-14T14:15:00.000Z"
+    },
+    {
+      "id": "buyer-4",
+      "role": "buyer",
+      "fullName": "Meera Kulkarni",
+      "companyName": "Sahyadri Export House (Sample)",
+      "businessCategory": "Agricultural exporter",
+      "email": "sahyadri@demo.local",
+      "phone": "90004 10112",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "city": "Pune"
+      },
+      "cropsCommonlyPurchased": [
+        "Onions",
+        "Chillies",
+        "Groundnuts"
+      ],
+      "companyDescription": "Sample agricultural exporter focused on export-grade red onions and dry spices.",
+      "isSample": true,
+      "createdAt": "2026-11-16T09:40:00.000Z"
+    },
+    {
+      "id": "buyer-5",
+      "role": "buyer",
+      "fullName": "Karthik Subramanian",
+      "companyName": "Kaveri Grain Mills (Sample)",
+      "businessCategory": "Agricultural company",
+      "email": "kaveri@demo.local",
+      "phone": "90005 12123",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Coimbatore",
+        "city": "Coimbatore"
+      },
+      "cropsCommonlyPurchased": [
+        "Rice",
+        "Maize",
+        "Groundnuts"
+      ],
+      "companyDescription": "Sample grain processing mill buying clean dry paddy, maize, and oil-rich groundnuts.",
+      "isSample": true,
+      "createdAt": "2026-11-19T16:10:00.000Z"
+    },
+    {
+      "id": "buyer-6",
+      "role": "buyer",
+      "fullName": "Deepak Verma",
+      "companyName": "CityFresh Retail Mart (Sample)",
+      "businessCategory": "Retail business",
+      "email": "cityfresh@demo.local",
+      "phone": "90006 13134",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Tirupati",
+        "city": "Tirupati"
+      },
+      "cropsCommonlyPurchased": [
+        "Tomatoes",
+        "Potatoes",
+        "Onions"
+      ],
+      "companyDescription": "Sample local retail group buying fresh daily produce from nearby farms in Chittoor and Kolar.",
+      "isSample": true,
+      "createdAt": "2026-11-21T11:00:00.000Z"
+    },
+    {
+      "id": "buyer-7",
+      "role": "buyer",
+      "fullName": "Suresh Babu",
+      "companyName": "Vizag Fresh Produce Hub (Sample)",
+      "businessCategory": "Wholesale trader",
+      "email": "vizag.buyer@demo.local",
+      "phone": "90007 14145",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Visakhapatnam"
+      },
+      "cropsCommonlyPurchased": [
+        "Tomatoes",
+        "Onions",
+        "Potatoes",
+        "Rice"
+      ],
+      "companyDescription": "Sample wholesale produce hub serving Visakhapatnam city markets and restaurants.",
+      "isSample": true,
+      "createdAt": "2026-11-23T10:30:00.000Z"
+    },
+    {
+      "id": "buyer-8",
+      "role": "buyer",
+      "fullName": "Rani Devi",
+      "companyName": "Uttarandhra Agro Foods (Sample)",
+      "businessCategory": "Food-processing industry",
+      "email": "vizianagaram.buyer@demo.local",
+      "phone": "90008 15156",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vizianagaram",
+        "city": "Vizianagaram"
+      },
+      "cropsCommonlyPurchased": [
+        "Tomatoes",
+        "Onions",
+        "Maize",
+        "Chillies"
+      ],
+      "companyDescription": "Sample food buyer sourcing from Vizianagaram, Visakhapatnam, and Srikakulam districts.",
+      "isSample": true,
+      "createdAt": "2026-11-24T11:00:00.000Z"
+    },
+    {
+      "id": "buyer-9",
+      "role": "buyer",
+      "fullName": "Mohan Krishna",
+      "companyName": "Srikakulam Grain & Veg Mart (Sample)",
+      "businessCategory": "Supermarket chain",
+      "email": "srikakulam.buyer@demo.local",
+      "phone": "90009 16167",
+      "passwordHash": "585cfead2606d9ae143d90bac1552c5c:d85ab1a9310141d75e7468a9085b352ad828180b6dfc092880fbf8a242fd96e70bb0b65feda26bf5cb7a8cb6b9b6da12f2e35ecb8f6155b9b531644f705429c6",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Srikakulam",
+        "city": "Srikakulam"
+      },
+      "cropsCommonlyPurchased": [
+        "Rice",
+        "Tomatoes",
+        "Onions",
+        "Groundnuts"
+      ],
+      "companyDescription": "Sample regional buyer sourcing directly from North Coastal Andhra Pradesh farmers.",
+      "isSample": true,
+      "createdAt": "2026-11-25T12:00:00.000Z"
+    },
+    {
+      "id": "farmer-8c86db12",
+      "role": "farmer",
+      "fullName": "chandan",
+      "email": "c@gmail.com",
+      "phone": "123456789",
+      "passwordHash": "cf83e96819960d51a37bd9a694cd3e40:45c0e9fa178694e2dfbb9eeb59ffd797988e031e1fba99825ea7286ce806defd01abea782007e6f30ba1abc3c20d65bcc87a6092ad33b5798b3df85f8897544c",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Kommadi"
+      },
+      "preferredLanguage": "en",
+      "isSample": false,
+      "createdAt": "2026-12-31T06:10:10.653Z",
+      "bio": "",
+      "farmSize": ""
+    },
+    {
+      "id": "buyer-27057e51",
+      "role": "buyer",
+      "fullName": "ramesh",
+      "email": "ramesh@gmail.com",
+      "phone": "123456780",
+      "passwordHash": "0d2df9535c2a9cd16c8c093609f92bdd:823e0de1389f4a591835e23b681a67b5f50a6ba8ffe9f33291b9fd5da5e9d401ec8f9d919e7de0a446800a9c861535983a460ea907dc6ce2092d98d113ca2d9d",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Viskhapatanam",
+        "city": "naidu"
+      },
+      "preferredLanguage": "en",
+      "isSample": false,
+      "createdAt": "2026-12-31T06:13:34.394Z",
+      "companyName": "ramesh",
+      "businessCategory": "Wholesale trader",
+      "cropsCommonlyPurchased": [],
+      "companyDescription": ""
+    },
+    {
+      "id": "farmer-795dc2f0",
+      "role": "farmer",
+      "fullName": "Shanmukh",
+      "email": "s@gmail.com",
+      "phone": "123456781",
+      "passwordHash": "9fc886f494eb68e114625cdd838af49c:54fca1009d05ec1397328c31085b7f87967fe3e1e9de12bf1622c87b5e0db35ed5e05f96fc86d1fba741590de4cc14792248bcd508641a31cb9d8efe369d06a4",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Srikakulam",
+        "city": "naidu"
+      },
+      "preferredLanguage": "en",
+      "isSample": false,
+      "createdAt": "2026-12-31T06:35:27.459Z",
+      "bio": "",
+      "farmSize": ""
+    },
+    {
+      "id": "farmer-171536a4",
+      "role": "farmer",
+      "fullName": "Tarun",
+      "email": "t@gmail.com",
+      "phone": "987654321",
+      "passwordHash": "8fd671b7ee981f3334ce867ec91708f1:6b82864d1507c777c796378437045109a9df56c5861545d8c52986689a0b85e22d84ec7638e484336572f835d1b13030c7bd78014e930e5163b59f15fc567658",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Tagarapuvalasa",
+        "lat": 17.920903,
+        "lng": 83.424894
+      },
+      "preferredLanguage": "en",
+      "isSample": false,
+      "createdAt": "2026-12-31T07:00:56.140Z",
+      "bio": "",
+      "farmSize": ""
+    },
+    {
+      "id": "farmer-9e2d05f1",
+      "role": "farmer",
+      "fullName": "Karthik",
+      "email": "k@gmail.com",
+      "phone": "2020202020",
+      "passwordHash": "da6e46623aa67128c89551eb860543e1:d21c0f36edeee20aae5540a1457bf37d4cbbd9168689ec652ea244da9f5a0c625751dfdde2c52780296a80c5df9b4bf983c8112b2dbef8bdcac1b49893fde3b8",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Tagarapuvalasa",
+        "lat": 17.920803,
+        "lng": 83.424761
+      },
+      "preferredLanguage": "en",
+      "isSample": false,
+      "createdAt": "2026-12-31T07:54:41.650Z",
+      "bio": "",
+      "farmSize": ""
+    },
+    {
+      "id": "buyer-46c69eac",
+      "role": "buyer",
+      "fullName": "Bhaskar",
+      "email": "b@gmail.com",
+      "phone": "123456785",
+      "passwordHash": "48658df8b3940f5a1bccb97d670541a1:536ed64f2da634f47899876a7411085a8688d988d14c1fa338d336ee10a9d8ffc1371689f2e199e56b7b7017e9043e68497543695bc5a67cd82047cb91aebe56",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Tagarapuvalasa",
+        "lat": 17.920835,
+        "lng": 83.42478
+      },
+      "preferredLanguage": "en",
+      "isSample": false,
+      "createdAt": "2026-12-31T08:14:54.342Z",
+      "companyName": "Bhaskar",
+      "businessCategory": "Wholesale trader",
+      "cropsCommonlyPurchased": [],
+      "companyDescription": ""
+    }
+  ],
+  "sessions": [
+    {
+      "token": "3c022d139db0cff92eb145ebba6a926891f52e5b7ca458287757eeaf9a2e9b65",
+      "userId": "farmer-7",
+      "createdAt": "2026-12-31T06:32:04.923Z"
+    },
+    {
+      "token": "9e2f7dae29617628b66a2166e187151bbb2c5e9d1c8eedf2be4e0ff3a3b929b5",
+      "userId": "farmer-7",
+      "createdAt": "2026-12-31T06:58:52.413Z"
+    },
+    {
+      "token": "39f60406a73f32ecf399bf655bb35f3dfcdb697b327f09b1aac88211e4a8b5a3",
+      "userId": "farmer-7",
+      "createdAt": "2026-12-31T07:38:33.972Z"
+    },
+    {
+      "token": "17fa59e918cae2e23ecc8efce4519b183745897e393f886b69a8976047d79c54",
+      "userId": "buyer-7",
+      "createdAt": "2026-12-31T07:38:34.069Z"
+    },
+    {
+      "token": "fc4e44dcfafcb938861e1501445a3f6f618b1613ea912ce5bd1f8275d69af18c",
+      "userId": "farmer-8c86db12",
+      "createdAt": "2026-12-31T09:09:55.195Z"
+    }
+  ],
+  "cropListings": [
+    {
+      "id": "crop-1",
+      "farmerId": "farmer-1",
+      "cropName": "Tomatoes",
+      "availableQtyKg": 1200,
+      "originalQtyKg": 1200,
+      "expectedPricePerKg": 23,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Chittoor",
+        "city": "Madanapalle"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-28",
+      "description": "Firm red hybrid tomatoes, hand-sorted into clean crates. Suitable for retail or sauce processing.",
+      "status": "active",
+      "createdAt": "2026-12-22T09:00:00.000Z"
+    },
+    {
+      "id": "crop-2",
+      "farmerId": "farmer-1",
+      "cropName": "Groundnuts",
+      "availableQtyKg": 600,
+      "originalQtyKg": 600,
+      "expectedPricePerKg": 68,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Chittoor",
+        "city": "Madanapalle"
+      },
+      "qualityGrade": "Grade B",
+      "harvestDate": "2026-12-18",
+      "description": "Well-dried pods packed in 40 kg jute bags. Moisture under 9%.",
+      "status": "active",
+      "createdAt": "2026-12-19T08:00:00.000Z"
+    },
+    {
+      "id": "crop-3",
+      "farmerId": "farmer-1",
+      "cropName": "Chillies",
+      "availableQtyKg": 0,
+      "originalQtyKg": 350,
+      "expectedPricePerKg": 145,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Chittoor",
+        "city": "Madanapalle"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-11-25",
+      "description": "Previous harvest completely sold out.",
+      "status": "closed",
+      "createdAt": "2026-11-26T09:00:00.000Z"
+    },
+    {
+      "id": "crop-4",
+      "farmerId": "farmer-2",
+      "cropName": "Chillies",
+      "availableQtyKg": 900,
+      "originalQtyKg": 900,
+      "expectedPricePerKg": 155,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Guntur",
+        "city": "Guntur"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-20",
+      "description": "Sun-dried Teja variety chillies, deep red colour, packed in clean gunny sacks.",
+      "status": "active",
+      "createdAt": "2026-12-21T10:00:00.000Z"
+    },
+    {
+      "id": "crop-5",
+      "farmerId": "farmer-2",
+      "cropName": "Rice",
+      "availableQtyKg": 2500,
+      "originalQtyKg": 2500,
+      "expectedPricePerKg": 38,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Guntur",
+        "city": "Guntur"
+      },
+      "qualityGrade": "Grade B",
+      "harvestDate": "2026-12-15",
+      "description": "Sona Masoori medium grain paddy/rice lot, low breakage.",
+      "status": "active",
+      "createdAt": "2026-12-18T11:30:00.000Z"
+    },
+    {
+      "id": "crop-6",
+      "farmerId": "farmer-3",
+      "cropName": "Onions",
+      "availableQtyKg": 3500,
+      "originalQtyKg": 3500,
+      "expectedPricePerKg": 27,
+      "location": {
+        "state": "Maharashtra",
+        "district": "Nashik",
+        "city": "Lasalgaon"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-19",
+      "description": "Cured Nashik red onions, medium-to-large size, good shelf life for transport.",
+      "status": "active",
+      "createdAt": "2026-12-20T07:30:00.000Z"
+    },
+    {
+      "id": "crop-7",
+      "farmerId": "farmer-3",
+      "cropName": "Potatoes",
+      "availableQtyKg": 1800,
+      "originalQtyKg": 1800,
+      "expectedPricePerKg": 21,
+      "location": {
+        "state": "Maharashtra",
+        "district": "Nashik",
+        "city": "Lasalgaon"
+      },
+      "qualityGrade": "Grade B",
+      "harvestDate": "2026-12-22",
+      "description": "Clean washed table potatoes, uniform size in 50 kg mesh bags.",
+      "status": "active",
+      "createdAt": "2026-12-23T08:40:00.000Z"
+    },
+    {
+      "id": "crop-8",
+      "farmerId": "farmer-4",
+      "cropName": "Rice",
+      "availableQtyKg": 4000,
+      "originalQtyKg": 4000,
+      "expectedPricePerKg": 41,
+      "location": {
+        "state": "Telangana",
+        "district": "Warangal",
+        "city": "Warangal"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-12",
+      "description": "Aged Sona Masoori rice ready for wholesale or mill pickup.",
+      "status": "active",
+      "createdAt": "2026-12-14T10:00:00.000Z"
+    },
+    {
+      "id": "crop-9",
+      "farmerId": "farmer-4",
+      "cropName": "Maize",
+      "availableQtyKg": 2200,
+      "originalQtyKg": 2200,
+      "expectedPricePerKg": 22,
+      "location": {
+        "state": "Telangana",
+        "district": "Warangal",
+        "city": "Warangal"
+      },
+      "qualityGrade": "Grade B",
+      "harvestDate": "2026-12-17",
+      "description": "Bright yellow dry maize kernels, suitable for feed mills and starch processing.",
+      "status": "active",
+      "createdAt": "2026-12-18T14:20:00.000Z"
+    },
+    {
+      "id": "crop-10",
+      "farmerId": "farmer-5",
+      "cropName": "Tomatoes",
+      "availableQtyKg": 2400,
+      "originalQtyKg": 2400,
+      "expectedPricePerKg": 24,
+      "location": {
+        "state": "Karnataka",
+        "district": "Kolar",
+        "city": "Kolar"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-29",
+      "description": "Freshly harvested Kolar hybrid tomatoes, uniform bright red grade.",
+      "status": "active",
+      "createdAt": "2026-12-26T06:00:00.000Z"
+    },
+    {
+      "id": "crop-11",
+      "farmerId": "farmer-5",
+      "cropName": "Potatoes",
+      "availableQtyKg": 750,
+      "originalQtyKg": 750,
+      "expectedPricePerKg": 23,
+      "location": {
+        "state": "Karnataka",
+        "district": "Kolar",
+        "city": "Kolar"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-24",
+      "description": "Fresh thin-skin table potatoes sorted for supermarkets.",
+      "status": "active",
+      "createdAt": "2026-12-25T09:10:00.000Z"
+    },
+    {
+      "id": "crop-12",
+      "farmerId": "farmer-6",
+      "cropName": "Groundnuts",
+      "availableQtyKg": 1500,
+      "originalQtyKg": 1500,
+      "expectedPricePerKg": 66,
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Erode",
+        "city": "Erode"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-16",
+      "description": "Bold-kernel groundnut pods, sun-dried and free from stones.",
+      "status": "active",
+      "createdAt": "2026-12-17T08:00:00.000Z"
+    },
+    {
+      "id": "crop-13",
+      "farmerId": "farmer-6",
+      "cropName": "Maize",
+      "availableQtyKg": 1300,
+      "originalQtyKg": 1300,
+      "expectedPricePerKg": 21,
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Erode",
+        "city": "Erode"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-20",
+      "description": "Clean dry yellow maize harvested from irrigated plot.",
+      "status": "active",
+      "createdAt": "2026-12-22T09:15:00.000Z"
+    },
+    {
+      "id": "crop-14",
+      "farmerId": "farmer-3",
+      "cropName": "Tomatoes",
+      "availableQtyKg": 450,
+      "originalQtyKg": 450,
+      "expectedPricePerKg": 20,
+      "location": {
+        "state": "Maharashtra",
+        "district": "Nashik",
+        "city": "Lasalgaon"
+      },
+      "qualityGrade": "Grade B",
+      "harvestDate": "2026-12-27",
+      "description": "Ripe tomatoes ideal for pulp, ketchup, and food processing.",
+      "status": "active",
+      "createdAt": "2026-12-27T07:00:00.000Z"
+    },
+    {
+      "id": "crop-15",
+      "farmerId": "farmer-7",
+      "cropName": "Tomatoes",
+      "availableQtyKg": 800,
+      "originalQtyKg": 800,
+      "expectedPricePerKg": 24,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Visakhapatnam"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-29",
+      "description": "Freshly harvested Vizag farm tomatoes packed in 25 kg crates.",
+      "status": "active",
+      "createdAt": "2026-12-29T06:30:00.000Z"
+    },
+    {
+      "id": "crop-16",
+      "farmerId": "farmer-8",
+      "cropName": "Onions",
+      "availableQtyKg": 1100,
+      "originalQtyKg": 1100,
+      "expectedPricePerKg": 28,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vizianagaram",
+        "city": "Vizianagaram"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-27",
+      "description": "Dry red onions harvested near Vizianagaram, clean mesh sacks.",
+      "status": "active",
+      "createdAt": "2026-12-28T07:00:00.000Z"
+    },
+    {
+      "id": "crop-17",
+      "farmerId": "farmer-9",
+      "cropName": "Rice",
+      "availableQtyKg": 1900,
+      "originalQtyKg": 1900,
+      "expectedPricePerKg": 39,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Srikakulam",
+        "city": "Srikakulam"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-22",
+      "description": "Clean Sona Masoori rice lot ready for mill or wholesale pickup.",
+      "status": "active",
+      "createdAt": "2026-12-26T08:00:00.000Z"
+    },
+    {
+      "id": "crop-47ca6253",
+      "farmerId": "farmer-8c86db12",
+      "cropName": "Tomatoes",
+      "availableQtyKg": 0,
+      "originalQtyKg": 100,
+      "expectedPricePerKg": 25,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Viskhapatanam",
+        "city": "naidu"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "",
+      "description": "",
+      "status": "closed",
+      "createdAt": "2026-12-31T06:13:08.433Z"
+    },
+    {
+      "id": "crop-5b6b3f1e",
+      "farmerId": "farmer-8c86db12",
+      "cropName": "Chillies",
+      "availableQtyKg": 0,
+      "originalQtyKg": 100,
+      "expectedPricePerKg": 25,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vizianagaram",
+        "city": "naidu"
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "",
+      "description": "",
+      "status": "closed",
+      "createdAt": "2026-12-31T06:17:51.386Z"
+    },
+    {
+      "id": "crop-5a21802f",
+      "farmerId": "farmer-795dc2f0",
+      "cropName": "Onions",
+      "availableQtyKg": 0,
+      "originalQtyKg": 60,
+      "expectedPricePerKg": 25,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Srikakulam",
+        "city": "naidu"
+      },
+      "preferredCities": [
+        "naidu",
+        "Vizianagaram",
+        "Hyderabad",
+        "Visakhapatnam"
+      ],
+      "qualityGrade": "Grade A",
+      "harvestDate": "",
+      "description": "",
+      "status": "closed",
+      "createdAt": "2026-12-31T06:36:50.831Z"
+    },
+    {
+      "id": "crop-7ee31f2e",
+      "farmerId": "farmer-171536a4",
+      "cropName": "Tomatoes",
+      "availableQtyKg": 50,
+      "originalQtyKg": 50,
+      "expectedPricePerKg": 30,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Tagarapuvalasa",
+        "lat": 17.920903,
+        "lng": 83.424894
+      },
+      "preferredCities": [
+        "Tagarapuvalasa",
+        "Visakhapatnam",
+        "Srikakulam"
+      ],
+      "qualityGrade": "Grade A",
+      "harvestDate": "",
+      "description": "",
+      "status": "active",
+      "createdAt": "2026-12-31T07:01:28.010Z"
+    },
+    {
+      "id": "crop-f14cf90d",
+      "farmerId": "farmer-9e2d05f1",
+      "cropName": "Tomatoes",
+      "availableQtyKg": 0,
+      "originalQtyKg": 100,
+      "expectedPricePerKg": 28,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Tagarapuvalasa",
+        "lat": 17.920803,
+        "lng": 83.424761
+      },
+      "qualityGrade": "Grade A",
+      "harvestDate": "",
+      "description": "Added during registration.",
+      "status": "closed",
+      "createdAt": "2026-12-31T07:54:41.650Z"
+    },
+    {
+      "id": "crop-cec59309",
+      "farmerId": "farmer-9e2d05f1",
+      "cropName": "Chillies",
+      "availableQtyKg": 200,
+      "originalQtyKg": 200,
+      "expectedPricePerKg": 170,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Tagarapuvalasa",
+        "lat": 17.920803,
+        "lng": 83.424761
+      },
+      "preferredCities": [
+        "Tagarapuvalasa",
+        "Pune",
+        "Warangal"
+      ],
+      "preferredMandis": [],
+      "qualityGrade": "Grade B",
+      "harvestDate": "",
+      "description": "",
+      "status": "active",
+      "createdAt": "2026-12-31T07:57:23.162Z"
+    },
+    {
+      "id": "crop-8f27f446",
+      "farmerId": "farmer-8c86db12",
+      "cropName": "Potatoes",
+      "availableQtyKg": 60,
+      "originalQtyKg": 100,
+      "expectedPricePerKg": 25,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Tagarapuvalasa",
+        "lat": 17.920828,
+        "lng": 83.424694
+      },
+      "preferredCities": [
+        "Hyderabad",
+        "Coimbatore"
+      ],
+      "preferredMandis": [
+        "Bowenpally Market"
+      ],
+      "qualityGrade": "Grade A",
+      "harvestDate": "",
+      "description": "",
+      "status": "active",
+      "createdAt": "2026-12-31T08:09:50.874Z"
+    },
+    {
+      "id": "crop-24330b3d",
+      "farmerId": "farmer-8c86db12",
+      "cropName": "Rice",
+      "availableQtyKg": 0,
+      "originalQtyKg": 90,
+      "expectedPricePerKg": 43,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "naidu"
+      },
+      "preferredCities": [
+        "naidu",
+        "Mysuru",
+        "Srikakulam"
+      ],
+      "preferredMandis": [],
+      "qualityGrade": "Grade A",
+      "harvestDate": "",
+      "description": "",
+      "status": "closed",
+      "createdAt": "2026-12-31T08:31:41.644Z"
+    },
+    {
+      "id": "crop-7d9ff699",
+      "farmerId": "farmer-9e2d05f1",
+      "cropName": "Groundnuts",
+      "availableQtyKg": 100,
+      "originalQtyKg": 100,
+      "expectedPricePerKg": 75,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Tagarapuvalasa",
+        "lat": 17.920803,
+        "lng": 83.424761
+      },
+      "preferredCities": [
+        "Tagarapuvalasa",
+        "Anakapalli"
+      ],
+      "preferredMandis": [],
+      "qualityGrade": "Grade A",
+      "harvestDate": "",
+      "description": "",
+      "status": "active",
+      "createdAt": "2026-12-31T08:36:37.673Z"
+    },
+    {
+      "id": "crop-1ee6ea00",
+      "farmerId": "farmer-8c86db12",
+      "cropName": "Groundnuts",
+      "availableQtyKg": 0,
+      "originalQtyKg": 400,
+      "expectedPricePerKg": 70,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Kommadi"
+      },
+      "preferredCities": [
+        "Kommadi",
+        "Vijayawada",
+        "Chittoor"
+      ],
+      "preferredMandis": [],
+      "qualityGrade": "Grade A",
+      "harvestDate": "",
+      "description": "",
+      "status": "closed",
+      "createdAt": "2026-12-31T09:02:13.807Z"
+    },
+    {
+      "id": "crop-e6bbd727",
+      "farmerId": "farmer-8c86db12",
+      "cropName": "Rice",
+      "availableQtyKg": 1000,
+      "originalQtyKg": 1000,
+      "expectedPricePerKg": 47,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Kommadi"
+      },
+      "preferredCities": [
+        "Kommadi",
+        "Srikakulam"
+      ],
+      "preferredMandis": [],
+      "qualityGrade": "Grade A",
+      "harvestDate": "2026-12-31",
+      "description": "",
+      "status": "active",
+      "createdAt": "2026-12-31T09:07:55.150Z"
+    }
+  ],
+  "buyerRequirements": [
+    {
+      "id": "reqmt-1",
+      "buyerId": "buyer-1",
+      "cropName": "Tomatoes",
+      "requiredQtyKg": 2000,
+      "originalQtyKg": 2000,
+      "offeredPricePerKg": 24,
+      "location": {
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "city": "Hyderabad"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-05",
+      "description": "Weekly processing requirement for fresh firm tomatoes. Crate loading preferred.",
+      "status": "active",
+      "createdAt": "2026-12-24T10:00:00.000Z"
+    },
+    {
+      "id": "reqmt-2",
+      "buyerId": "buyer-1",
+      "cropName": "Onions",
+      "requiredQtyKg": 1500,
+      "originalQtyKg": 1500,
+      "offeredPricePerKg": 29,
+      "location": {
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "city": "Hyderabad"
+      },
+      "qualityRequirements": "Grade B",
+      "deliveryDate": "2027-01-08",
+      "description": "Dry cured red onions needed for dehydration unit.",
+      "status": "active",
+      "createdAt": "2026-12-25T11:30:00.000Z"
+    },
+    {
+      "id": "reqmt-3",
+      "buyerId": "buyer-1",
+      "cropName": "Chillies",
+      "requiredQtyKg": 600,
+      "originalQtyKg": 600,
+      "offeredPricePerKg": 160,
+      "location": {
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "city": "Hyderabad"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-12",
+      "description": "High-colour dry chillies for spice blend production.",
+      "status": "active",
+      "createdAt": "2026-12-26T09:15:00.000Z"
+    },
+    {
+      "id": "reqmt-4",
+      "buyerId": "buyer-2",
+      "cropName": "Tomatoes",
+      "requiredQtyKg": 800,
+      "originalQtyKg": 800,
+      "offeredPricePerKg": 26,
+      "location": {
+        "state": "Karnataka",
+        "district": "Bengaluru",
+        "city": "Bengaluru"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-04",
+      "description": "Fresh retail-ready tomatoes with zero bruising and uniform red colour.",
+      "status": "active",
+      "createdAt": "2026-12-27T08:00:00.000Z"
+    },
+    {
+      "id": "reqmt-5",
+      "buyerId": "buyer-2",
+      "cropName": "Potatoes",
+      "requiredQtyKg": 1200,
+      "originalQtyKg": 1200,
+      "offeredPricePerKg": 24,
+      "location": {
+        "state": "Karnataka",
+        "district": "Bengaluru",
+        "city": "Bengaluru"
+      },
+      "qualityRequirements": "Grade B",
+      "deliveryDate": "2027-01-06",
+      "description": "Clean medium-size table potatoes in breathable mesh bags.",
+      "status": "active",
+      "createdAt": "2026-12-26T14:20:00.000Z"
+    },
+    {
+      "id": "reqmt-6",
+      "buyerId": "buyer-3",
+      "cropName": "Rice",
+      "requiredQtyKg": 3000,
+      "originalQtyKg": 3000,
+      "offeredPricePerKg": 40,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vijayawada",
+        "city": "Vijayawada"
+      },
+      "qualityRequirements": "Grade B",
+      "deliveryDate": "2027-01-15",
+      "description": "Bulk Sona Masoori lot for regional wholesale distribution.",
+      "status": "active",
+      "createdAt": "2026-12-21T10:15:00.000Z"
+    },
+    {
+      "id": "reqmt-7",
+      "buyerId": "buyer-3",
+      "cropName": "Groundnuts",
+      "requiredQtyKg": 500,
+      "originalQtyKg": 500,
+      "offeredPricePerKg": 70,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vijayawada",
+        "city": "Vijayawada"
+      },
+      "qualityRequirements": "Grade B",
+      "deliveryDate": "2027-01-10",
+      "description": "Dry pods with low moisture content. Direct pickup available.",
+      "status": "active",
+      "createdAt": "2026-12-23T09:50:00.000Z"
+    },
+    {
+      "id": "reqmt-8",
+      "buyerId": "buyer-4",
+      "cropName": "Onions",
+      "requiredQtyKg": 3000,
+      "originalQtyKg": 3000,
+      "offeredPricePerKg": 30,
+      "location": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "city": "Pune"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-09",
+      "description": "Export-grade Nashik red onions, 55mm+ diameter preferred.",
+      "status": "active",
+      "createdAt": "2026-12-22T12:00:00.000Z"
+    },
+    {
+      "id": "reqmt-9",
+      "buyerId": "buyer-4",
+      "cropName": "Chillies",
+      "requiredQtyKg": 1000,
+      "originalQtyKg": 1000,
+      "offeredPricePerKg": 158,
+      "location": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "city": "Pune"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-18",
+      "description": "Clean stemless or with-stem Teja dry chillies for export orders.",
+      "status": "active",
+      "createdAt": "2026-12-25T15:30:00.000Z"
+    },
+    {
+      "id": "reqmt-10",
+      "buyerId": "buyer-5",
+      "cropName": "Maize",
+      "requiredQtyKg": 2000,
+      "originalQtyKg": 2000,
+      "offeredPricePerKg": 23,
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Coimbatore",
+        "city": "Coimbatore"
+      },
+      "qualityRequirements": "Grade B",
+      "deliveryDate": "2027-01-14",
+      "description": "Yellow maize with moisture below 13% for milling unit.",
+      "status": "active",
+      "createdAt": "2026-12-23T16:10:00.000Z"
+    },
+    {
+      "id": "reqmt-11",
+      "buyerId": "buyer-5",
+      "cropName": "Groundnuts",
+      "requiredQtyKg": 1200,
+      "originalQtyKg": 1200,
+      "offeredPricePerKg": 68,
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Coimbatore",
+        "city": "Coimbatore"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-16",
+      "description": "Oil-mill grade groundnuts, bold size kernels.",
+      "status": "active",
+      "createdAt": "2026-12-24T11:45:00.000Z"
+    },
+    {
+      "id": "reqmt-12",
+      "buyerId": "buyer-6",
+      "cropName": "Tomatoes",
+      "requiredQtyKg": 500,
+      "originalQtyKg": 500,
+      "offeredPricePerKg": 25,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Tirupati",
+        "city": "Tirupati"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-03",
+      "description": "Nearby farm sourcing for retail stores in Tirupati. Quick pickup possible.",
+      "status": "active",
+      "createdAt": "2026-12-28T07:30:00.000Z"
+    },
+    {
+      "id": "reqmt-13",
+      "buyerId": "buyer-6",
+      "cropName": "Potatoes",
+      "requiredQtyKg": 0,
+      "originalQtyKg": 400,
+      "offeredPricePerKg": 22,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Tirupati",
+        "city": "Tirupati"
+      },
+      "qualityRequirements": "Grade B",
+      "deliveryDate": "2026-12-20",
+      "description": "Completed earlier batch requirement.",
+      "status": "closed",
+      "createdAt": "2026-12-10T08:00:00.000Z"
+    },
+    {
+      "id": "reqmt-14",
+      "buyerId": "buyer-6",
+      "cropName": "Mixed Vegetables",
+      "requiredQtyKg": 110,
+      "originalQtyKg": 110,
+      "offeredPricePerKg": 27,
+      "items": [
+        {
+          "cropName": "Onions",
+          "requiredQtyKg": 50,
+          "offeredPricePerKg": 29
+        },
+        {
+          "cropName": "Tomatoes",
+          "requiredQtyKg": 60,
+          "offeredPricePerKg": 25
+        }
+      ],
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Tirupati",
+        "city": "Tirupati"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-04",
+      "description": "Combined vegetable basket order: 50 kg Onions and 60 kg Tomatoes for local retail stores.",
+      "status": "active",
+      "createdAt": "2026-12-29T09:00:00.000Z"
+    },
+    {
+      "id": "reqmt-15",
+      "buyerId": "buyer-7",
+      "cropName": "Tomatoes",
+      "requiredQtyKg": 600,
+      "originalQtyKg": 600,
+      "offeredPricePerKg": 26,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Visakhapatnam"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-04",
+      "description": "Priority local sourcing in Visakhapatnam (Vizag) for daily wholesale supply.",
+      "status": "active",
+      "createdAt": "2026-12-30T06:00:00.000Z"
+    },
+    {
+      "id": "reqmt-16",
+      "buyerId": "buyer-8",
+      "cropName": "Mixed Vegetables",
+      "requiredQtyKg": 180,
+      "originalQtyKg": 180,
+      "offeredPricePerKg": 28,
+      "items": [
+        {
+          "cropName": "Onions",
+          "requiredQtyKg": 80,
+          "offeredPricePerKg": 30
+        },
+        {
+          "cropName": "Tomatoes",
+          "requiredQtyKg": 100,
+          "offeredPricePerKg": 26
+        }
+      ],
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vizianagaram",
+        "city": "Vizianagaram"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-06",
+      "description": "Buying combined fresh vegetables from Vizianagaram, Vizag, and Srikakulam farms.",
+      "status": "active",
+      "createdAt": "2026-12-29T12:00:00.000Z"
+    },
+    {
+      "id": "reqmt-17",
+      "buyerId": "buyer-9",
+      "cropName": "Rice",
+      "requiredQtyKg": 1500,
+      "originalQtyKg": 1500,
+      "offeredPricePerKg": 42,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Srikakulam",
+        "city": "Srikakulam"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "2027-01-11",
+      "description": "Seeking Sona Masoori rice from Srikakulam and neighboring districts.",
+      "status": "active",
+      "createdAt": "2026-12-29T15:00:00.000Z"
+    },
+    {
+      "id": "reqmt-686c7bbc",
+      "buyerId": "buyer-27057e51",
+      "cropName": "Tomatoes",
+      "requiredQtyKg": 0,
+      "originalQtyKg": 100,
+      "offeredPricePerKg": 25,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Viskhapatanam",
+        "city": "naidu"
+      },
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "",
+      "description": "",
+      "status": "closed",
+      "createdAt": "2026-12-31T06:13:52.482Z"
+    },
+    {
+      "id": "reqmt-1262f1a6",
+      "buyerId": "buyer-27057e51",
+      "cropName": "Mixed Vegetables",
+      "requiredQtyKg": 0,
+      "originalQtyKg": 160,
+      "offeredPricePerKg": 27,
+      "items": [
+        {
+          "cropName": "Onions",
+          "requiredQtyKg": 100,
+          "offeredPricePerKg": 29
+        },
+        {
+          "cropName": "Tomatoes",
+          "requiredQtyKg": 60,
+          "offeredPricePerKg": 25
+        }
+      ],
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "naidu"
+      },
+      "preferredCities": [
+        "naidu",
+        "Vizianagaram",
+        "Hyderabad"
+      ],
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "",
+      "description": "",
+      "status": "closed",
+      "createdAt": "2026-12-31T06:34:24.814Z"
+    },
+    {
+      "id": "reqmt-752dea51",
+      "buyerId": "buyer-27057e51",
+      "cropName": "Tomatoes",
+      "requiredQtyKg": 200,
+      "originalQtyKg": 200,
+      "offeredPricePerKg": 28,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "naidu"
+      },
+      "preferredCities": [
+        "naidu",
+        "Visakhapatnam"
+      ],
+      "preferredMandis": [],
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "",
+      "description": "",
+      "status": "active",
+      "createdAt": "2026-12-31T08:04:54.897Z"
+    },
+    {
+      "id": "reqmt-5ed8b3f6",
+      "buyerId": "buyer-27057e51",
+      "cropName": "Potatoes",
+      "requiredQtyKg": 0,
+      "originalQtyKg": 31,
+      "offeredPricePerKg": 19,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Tagarapuvalasa",
+        "lat": 17.920883,
+        "lng": 83.424861
+      },
+      "preferredCities": [
+        "naidu"
+      ],
+      "preferredMandis": [],
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "",
+      "description": "",
+      "status": "closed",
+      "createdAt": "2026-12-31T08:12:28.074Z"
+    },
+    {
+      "id": "reqmt-dea157d7",
+      "buyerId": "buyer-46c69eac",
+      "cropName": "Potatoes",
+      "requiredQtyKg": 0,
+      "originalQtyKg": 9,
+      "offeredPricePerKg": 25,
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Tagarapuvalasa",
+        "lat": 17.920835,
+        "lng": 83.42478
+      },
+      "preferredCities": [
+        "Tagarapuvalasa",
+        "Visakhapatnam"
+      ],
+      "preferredMandis": [
+        "Visakhapatnam Rythu Bazaar"
+      ],
+      "qualityRequirements": "Grade A",
+      "deliveryDate": "",
+      "description": "",
+      "status": "closed",
+      "createdAt": "2026-12-31T08:15:28.290Z"
+    }
+  ],
+  "marketPrices": [
+    {
+      "id": "mp-1",
+      "cropName": "Tomatoes",
+      "marketName": "Madanapalle Mandi (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Chittoor",
+        "city": "Madanapalle"
+      },
+      "pricePerKg": 24,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-2",
+      "cropName": "Tomatoes",
+      "marketName": "Kolar APMC Market (Sample)",
+      "location": {
+        "state": "Karnataka",
+        "district": "Kolar",
+        "city": "Kolar"
+      },
+      "pricePerKg": 26,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-3",
+      "cropName": "Tomatoes",
+      "marketName": "Bowenpally Market (Sample)",
+      "location": {
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "city": "Hyderabad"
+      },
+      "pricePerKg": 28,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-4",
+      "cropName": "Tomatoes",
+      "marketName": "Pimpalgaon Mandi (Sample)",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Nashik",
+        "city": "Nashik"
+      },
+      "pricePerKg": 22,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-5",
+      "cropName": "Tomatoes",
+      "marketName": "Koyambedu Market (Sample)",
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Chennai",
+        "city": "Chennai"
+      },
+      "pricePerKg": 27,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-6",
+      "cropName": "Onions",
+      "marketName": "Lasalgaon Mandi (Sample)",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Nashik",
+        "city": "Lasalgaon"
+      },
+      "pricePerKg": 28,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-7",
+      "cropName": "Onions",
+      "marketName": "Pune Market Yard (Sample)",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "city": "Pune"
+      },
+      "pricePerKg": 31,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-8",
+      "cropName": "Onions",
+      "marketName": "Kurnool Onion Mandi (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Kurnool",
+        "city": "Kurnool"
+      },
+      "pricePerKg": 26,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-9",
+      "cropName": "Onions",
+      "marketName": "Yeshwanthpur Market (Sample)",
+      "location": {
+        "state": "Karnataka",
+        "district": "Bengaluru",
+        "city": "Bengaluru"
+      },
+      "pricePerKg": 30,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-10",
+      "cropName": "Onions",
+      "marketName": "Malakpet Market (Sample)",
+      "location": {
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "city": "Hyderabad"
+      },
+      "pricePerKg": 29,
+      "lastUpdated": "2026-12-28"
+    },
+    {
+      "id": "mp-11",
+      "cropName": "Potatoes",
+      "marketName": "Kolar APMC Market (Sample)",
+      "location": {
+        "state": "Karnataka",
+        "district": "Kolar",
+        "city": "Kolar"
+      },
+      "pricePerKg": 23,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-12",
+      "cropName": "Potatoes",
+      "marketName": "Pune Market Yard (Sample)",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "city": "Pune"
+      },
+      "pricePerKg": 22,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-13",
+      "cropName": "Potatoes",
+      "marketName": "Hassan Mandi (Sample)",
+      "location": {
+        "state": "Karnataka",
+        "district": "Hassan",
+        "city": "Hassan"
+      },
+      "pricePerKg": 21,
+      "lastUpdated": "2026-12-28"
+    },
+    {
+      "id": "mp-14",
+      "cropName": "Potatoes",
+      "marketName": "Bowenpally Market (Sample)",
+      "location": {
+        "state": "Telangana",
+        "district": "Hyderabad",
+        "city": "Hyderabad"
+      },
+      "pricePerKg": 25,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-15",
+      "cropName": "Potatoes",
+      "marketName": "Coimbatore Market (Sample)",
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Coimbatore",
+        "city": "Coimbatore"
+      },
+      "pricePerKg": 24,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-16",
+      "cropName": "Rice",
+      "marketName": "Guntur Grain Mandi (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Guntur",
+        "city": "Guntur"
+      },
+      "pricePerKg": 39,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-17",
+      "cropName": "Rice",
+      "marketName": "Warangal Enumamula (Sample)",
+      "location": {
+        "state": "Telangana",
+        "district": "Warangal",
+        "city": "Warangal"
+      },
+      "pricePerKg": 41,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-18",
+      "cropName": "Rice",
+      "marketName": "Vijayawada Grain Yard (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vijayawada",
+        "city": "Vijayawada"
+      },
+      "pricePerKg": 42,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-19",
+      "cropName": "Rice",
+      "marketName": "Erode Rice Market (Sample)",
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Erode",
+        "city": "Erode"
+      },
+      "pricePerKg": 40,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-20",
+      "cropName": "Rice",
+      "marketName": "Mysuru APMC (Sample)",
+      "location": {
+        "state": "Karnataka",
+        "district": "Mysuru",
+        "city": "Mysuru"
+      },
+      "pricePerKg": 43,
+      "lastUpdated": "2026-12-28"
+    },
+    {
+      "id": "mp-21",
+      "cropName": "Maize",
+      "marketName": "Warangal Enumamula (Sample)",
+      "location": {
+        "state": "Telangana",
+        "district": "Warangal",
+        "city": "Warangal"
+      },
+      "pricePerKg": 22,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-22",
+      "cropName": "Maize",
+      "marketName": "Nizamabad Mandi (Sample)",
+      "location": {
+        "state": "Telangana",
+        "district": "Nizamabad",
+        "city": "Nizamabad"
+      },
+      "pricePerKg": 23,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-23",
+      "cropName": "Maize",
+      "marketName": "Erode Grain Yard (Sample)",
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Erode",
+        "city": "Erode"
+      },
+      "pricePerKg": 21,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-24",
+      "cropName": "Maize",
+      "marketName": "Coimbatore APMC (Sample)",
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Coimbatore",
+        "city": "Coimbatore"
+      },
+      "pricePerKg": 24,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-25",
+      "cropName": "Maize",
+      "marketName": "Hubballi Mandi (Sample)",
+      "location": {
+        "state": "Karnataka",
+        "district": "Hubballi",
+        "city": "Hubballi"
+      },
+      "pricePerKg": 22,
+      "lastUpdated": "2026-12-28"
+    },
+    {
+      "id": "mp-26",
+      "cropName": "Chillies",
+      "marketName": "Guntur Mirchi Yard (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Guntur",
+        "city": "Guntur"
+      },
+      "pricePerKg": 158,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-27",
+      "cropName": "Chillies",
+      "marketName": "Warangal Mirchi Yard (Sample)",
+      "location": {
+        "state": "Telangana",
+        "district": "Warangal",
+        "city": "Warangal"
+      },
+      "pricePerKg": 162,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-28",
+      "cropName": "Chillies",
+      "marketName": "Khammam Mandi (Sample)",
+      "location": {
+        "state": "Telangana",
+        "district": "Khammam",
+        "city": "Khammam"
+      },
+      "pricePerKg": 155,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-29",
+      "cropName": "Chillies",
+      "marketName": "Pune Spice Market (Sample)",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "city": "Pune"
+      },
+      "pricePerKg": 165,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-30",
+      "cropName": "Chillies",
+      "marketName": "Madurai Spice Yard (Sample)",
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Madurai",
+        "city": "Madurai"
+      },
+      "pricePerKg": 154,
+      "lastUpdated": "2026-12-28"
+    },
+    {
+      "id": "mp-31",
+      "cropName": "Groundnuts",
+      "marketName": "Anantapur Market Yard (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Anantapur",
+        "city": "Anantapur"
+      },
+      "pricePerKg": 67,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-32",
+      "cropName": "Groundnuts",
+      "marketName": "Chittoor APMC (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Chittoor",
+        "city": "Chittoor"
+      },
+      "pricePerKg": 69,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-33",
+      "cropName": "Groundnuts",
+      "marketName": "Erode Oilseed Yard (Sample)",
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Erode",
+        "city": "Erode"
+      },
+      "pricePerKg": 68,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-34",
+      "cropName": "Groundnuts",
+      "marketName": "Coimbatore Market (Sample)",
+      "location": {
+        "state": "Tamil Nadu",
+        "district": "Coimbatore",
+        "city": "Coimbatore"
+      },
+      "pricePerKg": 70,
+      "lastUpdated": "2026-12-29"
+    },
+    {
+      "id": "mp-35",
+      "cropName": "Groundnuts",
+      "marketName": "Vijayawada Mandi (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vijayawada",
+        "city": "Vijayawada"
+      },
+      "pricePerKg": 71,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-36",
+      "cropName": "Tomatoes",
+      "marketName": "Visakhapatnam Rythu Bazaar (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Visakhapatnam",
+        "city": "Visakhapatnam"
+      },
+      "pricePerKg": 26,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-37",
+      "cropName": "Onions",
+      "marketName": "Vizianagaram Market Yard (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Vizianagaram",
+        "city": "Vizianagaram"
+      },
+      "pricePerKg": 30,
+      "lastUpdated": "2026-12-30"
+    },
+    {
+      "id": "mp-38",
+      "cropName": "Rice",
+      "marketName": "Srikakulam Grain Mandi (Sample)",
+      "location": {
+        "state": "Andhra Pradesh",
+        "district": "Srikakulam",
+        "city": "Srikakulam"
+      },
+      "pricePerKg": 42,
+      "lastUpdated": "2026-12-30"
+    }
+  ],
+  "requests": [
+    {
+      "id": "req-1",
+      "code": "REQ-1001A",
+      "initiatedBy": "buyer",
+      "lastActionBy": "buyer",
+      "farmerId": "farmer-1",
+      "buyerId": "buyer-1",
+      "cropListingId": "crop-1",
+      "requirementId": "reqmt-1",
+      "cropName": "Tomatoes",
+      "quantityKg": 500,
+      "proposedPricePerKg": 24,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 505,
+      "estimatedTransportCost": 1980,
+      "breakdown": {
+        "quantityKg": 500,
+        "pricePerKg": 24,
+        "cropValue": 12000,
+        "transportCost": 1980,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 1980,
+        "farmerEstimatedProceeds": 12000,
+        "buyerEstimatedTotal": 13980
+      },
+      "note": "Interested in 500 kg of your Grade A Madanapalle tomatoes. We can arrange pickup from your farm gate.",
+      "status": "pending",
+      "createdAt": "2026-12-28T10:15:00.000Z",
+      "updatedAt": "2026-12-28T10:15:00.000Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "buyer",
+          "byName": "FreshHarvest Foods Pvt Ltd (Sample)",
+          "pricePerKg": 24,
+          "quantityKg": 500,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial purchase request sent.",
+          "at": "2026-12-28T10:15:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "req-2",
+      "code": "REQ-1002B",
+      "initiatedBy": "farmer",
+      "lastActionBy": "buyer",
+      "farmerId": "farmer-1",
+      "buyerId": "buyer-2",
+      "cropListingId": "crop-1",
+      "requirementId": "reqmt-4",
+      "cropName": "Tomatoes",
+      "quantityKg": 400,
+      "proposedPricePerKg": 25,
+      "transportArrangement": "shared",
+      "distanceKm": 140,
+      "estimatedTransportCost": 780,
+      "breakdown": {
+        "quantityKg": 400,
+        "pricePerKg": 25,
+        "cropValue": 10000,
+        "transportCost": 780,
+        "transportArrangement": "shared",
+        "farmerTransportShare": 390,
+        "buyerTransportShare": 390,
+        "farmerEstimatedProceeds": 9610,
+        "buyerEstimatedTotal": 10390
+      },
+      "note": "Can deliver 400 kg with shared transport at ₹25/kg.",
+      "status": "counteroffer",
+      "createdAt": "2026-12-27T09:00:00.000Z",
+      "updatedAt": "2026-12-29T11:30:00.000Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "farmer",
+          "byName": "Ramesh Reddy",
+          "pricePerKg": 26,
+          "quantityKg": 400,
+          "transportArrangement": "shared",
+          "note": "Selling request sent for 400 kg Grade A tomatoes.",
+          "at": "2026-12-27T09:00:00.000Z"
+        },
+        {
+          "action": "counteroffer",
+          "byRole": "buyer",
+          "byName": "GreenBasket Supermarkets (Sample)",
+          "pricePerKg": 25,
+          "quantityKg": 400,
+          "transportArrangement": "shared",
+          "note": "We can take 400 kg at ₹25/kg with shared transport.",
+          "at": "2026-12-29T11:30:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "req-3",
+      "code": "REQ-1003C",
+      "initiatedBy": "farmer",
+      "lastActionBy": "buyer",
+      "farmerId": "farmer-1",
+      "buyerId": "buyer-3",
+      "cropListingId": "crop-2",
+      "requirementId": "reqmt-7",
+      "cropName": "Groundnuts",
+      "quantityKg": 300,
+      "proposedPricePerKg": 69,
+      "transportArrangement": "farmer_delivers",
+      "distanceKm": 475,
+      "estimatedTransportCost": 1460,
+      "breakdown": {
+        "quantityKg": 300,
+        "pricePerKg": 69,
+        "cropValue": 20700,
+        "transportCost": 1460,
+        "transportArrangement": "farmer_delivers",
+        "farmerTransportShare": 1460,
+        "buyerTransportShare": 0,
+        "farmerEstimatedProceeds": 19240,
+        "buyerEstimatedTotal": 20700
+      },
+      "note": "Agreed on 300 kg dry groundnuts. Ready for delivery confirmation.",
+      "status": "accepted",
+      "createdAt": "2026-12-25T13:00:00.000Z",
+      "updatedAt": "2026-12-28T16:40:00.000Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "farmer",
+          "byName": "Ramesh Reddy",
+          "pricePerKg": 69,
+          "quantityKg": 300,
+          "transportArrangement": "farmer_delivers",
+          "note": "Offered 300 kg dried pods.",
+          "at": "2026-12-25T13:00:00.000Z"
+        },
+        {
+          "action": "accepted",
+          "byRole": "buyer",
+          "byName": "Deccan Agro Traders (Sample)",
+          "pricePerKg": 69,
+          "quantityKg": 300,
+          "transportArrangement": "farmer_delivers",
+          "note": "Offer accepted. Let us finalize dispatch date before marking completed.",
+          "at": "2026-12-28T16:40:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "req-4",
+      "code": "REQ-1004D",
+      "initiatedBy": "farmer",
+      "lastActionBy": "farmer",
+      "farmerId": "farmer-2",
+      "buyerId": "buyer-1",
+      "cropListingId": "crop-4",
+      "requirementId": "reqmt-3",
+      "cropName": "Chillies",
+      "quantityKg": 600,
+      "proposedPricePerKg": 158,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 285,
+      "estimatedTransportCost": 1460,
+      "breakdown": {
+        "quantityKg": 600,
+        "pricePerKg": 158,
+        "cropValue": 94800,
+        "transportCost": 1460,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 1460,
+        "farmerEstimatedProceeds": 94800,
+        "buyerEstimatedTotal": 96260
+      },
+      "note": "I have 900 kg of Guntur Teja Grade A chillies. Offering 600 kg as required.",
+      "status": "pending",
+      "createdAt": "2026-12-29T07:45:00.000Z",
+      "updatedAt": "2026-12-29T07:45:00.000Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "farmer",
+          "byName": "Lakshmi Devi",
+          "pricePerKg": 158,
+          "quantityKg": 600,
+          "transportArrangement": "buyer_pickup",
+          "note": "Selling request sent for 600 kg Teja dry chillies.",
+          "at": "2026-12-29T07:45:00.000Z"
+        }
+      ]
+    },
+    {
+      "id": "req-80a09992",
+      "code": "REQ-100548",
+      "initiatedBy": "buyer",
+      "lastActionBy": "farmer",
+      "farmerId": "farmer-8c86db12",
+      "buyerId": "buyer-27057e51",
+      "cropListingId": "crop-47ca6253",
+      "requirementId": "reqmt-686c7bbc",
+      "cropName": "Tomatoes",
+      "quantityKg": 100,
+      "proposedPricePerKg": 25,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 15,
+      "estimatedTransportCost": 300,
+      "breakdown": {
+        "quantityKg": 100,
+        "pricePerKg": 25,
+        "cropValue": 2500,
+        "transportCost": 300,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 300,
+        "farmerEstimatedProceeds": 2500,
+        "buyerEstimatedTotal": 2800
+      },
+      "note": "",
+      "status": "completed",
+      "createdAt": "2026-12-31T06:14:43.717Z",
+      "updatedAt": "2026-12-31T06:16:08.598Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 25,
+          "quantityKg": 100,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial purchase request sent.",
+          "at": "2026-12-31T06:14:43.717Z"
+        },
+        {
+          "action": "accept",
+          "byRole": "farmer",
+          "byName": "chandan",
+          "pricePerKg": 25,
+          "quantityKg": 100,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T06:16:02.150Z"
+        },
+        {
+          "action": "complete",
+          "byRole": "farmer",
+          "byName": "chandan",
+          "pricePerKg": 25,
+          "quantityKg": 100,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T06:16:08.598Z"
+        }
+      ],
+      "completedAt": "2026-12-31T06:16:08.598Z"
+    },
+    {
+      "id": "req-9eed89d7",
+      "code": "REQ-1006B5",
+      "initiatedBy": "farmer",
+      "lastActionBy": "buyer",
+      "farmerId": "farmer-795dc2f0",
+      "buyerId": "buyer-27057e51",
+      "cropListingId": "crop-5a21802f",
+      "requirementId": "reqmt-1262f1a6",
+      "cropName": "Onions",
+      "quantityKg": 60,
+      "proposedPricePerKg": 27,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 15,
+      "estimatedTransportCost": 250,
+      "breakdown": {
+        "quantityKg": 60,
+        "pricePerKg": 27,
+        "cropValue": 1620,
+        "transportCost": 250,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 250,
+        "farmerEstimatedProceeds": 1620,
+        "buyerEstimatedTotal": 1870
+      },
+      "note": "",
+      "status": "rejected",
+      "createdAt": "2026-12-31T06:38:53.775Z",
+      "updatedAt": "2026-12-31T06:39:15.906Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "farmer",
+          "byName": "Shan",
+          "pricePerKg": 27,
+          "quantityKg": 60,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial selling request sent.",
+          "at": "2026-12-31T06:38:53.775Z"
+        },
+        {
+          "action": "reject",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 27,
+          "quantityKg": 60,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T06:39:15.906Z"
+        }
+      ]
+    },
+    {
+      "id": "req-d38f7e71",
+      "code": "REQ-1007EE",
+      "initiatedBy": "farmer",
+      "lastActionBy": "farmer",
+      "farmerId": "farmer-795dc2f0",
+      "buyerId": "buyer-9",
+      "cropListingId": "crop-5a21802f",
+      "requirementId": "reqmt-17",
+      "cropName": "Onions",
+      "quantityKg": 60,
+      "proposedPricePerKg": 42,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 35,
+      "estimatedTransportCost": 260,
+      "breakdown": {
+        "quantityKg": 60,
+        "pricePerKg": 42,
+        "cropValue": 2520,
+        "transportCost": 260,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 260,
+        "farmerEstimatedProceeds": 2520,
+        "buyerEstimatedTotal": 2780
+      },
+      "note": "",
+      "status": "pending",
+      "createdAt": "2026-12-31T06:39:56.521Z",
+      "updatedAt": "2026-12-31T06:39:56.521Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "farmer",
+          "byName": "Shan",
+          "pricePerKg": 42,
+          "quantityKg": 60,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial selling request sent.",
+          "at": "2026-12-31T06:39:56.521Z"
+        }
+      ]
+    },
+    {
+      "id": "req-7f444e56",
+      "code": "REQ-100873",
+      "initiatedBy": "farmer",
+      "lastActionBy": "buyer",
+      "farmerId": "farmer-795dc2f0",
+      "buyerId": "buyer-27057e51",
+      "cropListingId": "crop-5a21802f",
+      "requirementId": "reqmt-1262f1a6",
+      "cropName": "Onions",
+      "quantityKg": 60,
+      "proposedPricePerKg": 27,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 15,
+      "estimatedTransportCost": 250,
+      "breakdown": {
+        "quantityKg": 60,
+        "pricePerKg": 27,
+        "cropValue": 1620,
+        "transportCost": 250,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 250,
+        "farmerEstimatedProceeds": 1620,
+        "buyerEstimatedTotal": 1870
+      },
+      "note": "",
+      "status": "completed",
+      "createdAt": "2026-12-31T06:59:32.038Z",
+      "updatedAt": "2026-12-31T07:06:24.610Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "farmer",
+          "byName": "Shan",
+          "pricePerKg": 27,
+          "quantityKg": 60,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial selling request sent.",
+          "at": "2026-12-31T06:59:32.038Z"
+        },
+        {
+          "action": "accept",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 27,
+          "quantityKg": 60,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T07:06:23.150Z"
+        },
+        {
+          "action": "complete",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 27,
+          "quantityKg": 60,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T07:06:24.610Z"
+        }
+      ],
+      "completedAt": "2026-12-31T07:06:24.610Z"
+    },
+    {
+      "id": "req-f3d60c44",
+      "code": "REQ-100934",
+      "initiatedBy": "buyer",
+      "lastActionBy": "buyer",
+      "farmerId": "farmer-171536a4",
+      "buyerId": "buyer-27057e51",
+      "cropListingId": "crop-7ee31f2e",
+      "requirementId": null,
+      "cropName": "Tomatoes",
+      "quantityKg": 50,
+      "proposedPricePerKg": 30,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 40,
+      "estimatedTransportCost": 260,
+      "breakdown": {
+        "quantityKg": 50,
+        "pricePerKg": 30,
+        "cropValue": 1500,
+        "transportCost": 260,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 260,
+        "farmerEstimatedProceeds": 1500,
+        "buyerEstimatedTotal": 1760
+      },
+      "note": "",
+      "status": "pending",
+      "createdAt": "2026-12-31T07:04:07.085Z",
+      "updatedAt": "2026-12-31T07:04:07.085Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 30,
+          "quantityKg": 50,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial purchase request sent.",
+          "at": "2026-12-31T07:04:07.085Z"
+        }
+      ]
+    },
+    {
+      "id": "req-9eb2f0de",
+      "code": "REQ-101095",
+      "initiatedBy": "farmer",
+      "lastActionBy": "buyer",
+      "farmerId": "farmer-9e2d05f1",
+      "buyerId": "buyer-27057e51",
+      "cropListingId": "crop-f14cf90d",
+      "requirementId": "reqmt-1262f1a6",
+      "cropName": "Tomatoes",
+      "quantityKg": 100,
+      "proposedPricePerKg": 27,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 35,
+      "estimatedTransportCost": 310,
+      "breakdown": {
+        "quantityKg": 100,
+        "pricePerKg": 27,
+        "cropValue": 2700,
+        "transportCost": 310,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 310,
+        "farmerEstimatedProceeds": 2700,
+        "buyerEstimatedTotal": 3010
+      },
+      "note": "",
+      "status": "completed",
+      "createdAt": "2026-12-31T07:58:17.047Z",
+      "updatedAt": "2026-12-31T08:03:26.351Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "farmer",
+          "byName": "Karthik",
+          "pricePerKg": 27,
+          "quantityKg": 100,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial selling request sent.",
+          "at": "2026-12-31T07:58:17.047Z"
+        },
+        {
+          "action": "accept",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 27,
+          "quantityKg": 100,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T07:59:49.046Z"
+        },
+        {
+          "action": "complete",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 27,
+          "quantityKg": 100,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T07:59:50.357Z"
+        }
+      ],
+      "stockDeducted": true,
+      "completedAt": "2026-12-31T07:59:50.357Z"
+    },
+    {
+      "id": "req-0f1e2f9c",
+      "code": "REQ-10113F",
+      "initiatedBy": "buyer",
+      "lastActionBy": "farmer",
+      "farmerId": "farmer-8c86db12",
+      "buyerId": "buyer-27057e51",
+      "cropListingId": "crop-5b6b3f1e",
+      "requirementId": null,
+      "cropName": "Chillies",
+      "quantityKg": 100,
+      "proposedPricePerKg": 25,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 15,
+      "estimatedTransportCost": 300,
+      "breakdown": {
+        "quantityKg": 100,
+        "pricePerKg": 25,
+        "cropValue": 2500,
+        "transportCost": 300,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 300,
+        "farmerEstimatedProceeds": 2500,
+        "buyerEstimatedTotal": 2800
+      },
+      "note": "",
+      "status": "accepted",
+      "createdAt": "2026-12-31T08:05:45.411Z",
+      "updatedAt": "2026-12-31T08:07:36.323Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 25,
+          "quantityKg": 100,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial purchase request sent.",
+          "at": "2026-12-31T08:05:45.411Z"
+        },
+        {
+          "action": "accept",
+          "byRole": "farmer",
+          "byName": "chandan",
+          "pricePerKg": 25,
+          "quantityKg": 100,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T08:07:36.323Z"
+        }
+      ],
+      "stockDeducted": true
+    },
+    {
+      "id": "req-d8e0a0a6",
+      "code": "REQ-101277",
+      "initiatedBy": "buyer",
+      "lastActionBy": "farmer",
+      "farmerId": "farmer-8c86db12",
+      "buyerId": "buyer-27057e51",
+      "cropListingId": "crop-8f27f446",
+      "requirementId": "reqmt-5ed8b3f6",
+      "cropName": "Potatoes",
+      "quantityKg": 31,
+      "proposedPricePerKg": 25,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 1,
+      "estimatedTransportCost": 220,
+      "breakdown": {
+        "quantityKg": 31,
+        "pricePerKg": 25,
+        "cropValue": 775,
+        "transportCost": 220,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 220,
+        "farmerEstimatedProceeds": 775,
+        "buyerEstimatedTotal": 995
+      },
+      "note": "",
+      "status": "accepted",
+      "createdAt": "2026-12-31T08:13:11.037Z",
+      "updatedAt": "2026-12-31T08:13:29.791Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 25,
+          "quantityKg": 31,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial purchase request sent.",
+          "at": "2026-12-31T08:13:11.037Z"
+        },
+        {
+          "action": "accept",
+          "byRole": "farmer",
+          "byName": "chandan",
+          "pricePerKg": 25,
+          "quantityKg": 31,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T08:13:29.791Z"
+        }
+      ],
+      "stockDeducted": true
+    },
+    {
+      "id": "req-3394328b",
+      "code": "REQ-1013E2",
+      "initiatedBy": "buyer",
+      "lastActionBy": "farmer",
+      "farmerId": "farmer-8c86db12",
+      "buyerId": "buyer-46c69eac",
+      "cropListingId": "crop-8f27f446",
+      "requirementId": "reqmt-dea157d7",
+      "cropName": "Potatoes",
+      "quantityKg": 9,
+      "proposedPricePerKg": 25,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 1,
+      "estimatedTransportCost": 190,
+      "breakdown": {
+        "quantityKg": 9,
+        "pricePerKg": 25,
+        "cropValue": 225,
+        "transportCost": 190,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 190,
+        "farmerEstimatedProceeds": 225,
+        "buyerEstimatedTotal": 415
+      },
+      "note": "",
+      "status": "accepted",
+      "createdAt": "2026-12-31T08:15:35.838Z",
+      "updatedAt": "2026-12-31T08:15:52.287Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "buyer",
+          "byName": "Bhaskar",
+          "pricePerKg": 25,
+          "quantityKg": 9,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial purchase request sent.",
+          "at": "2026-12-31T08:15:35.838Z"
+        },
+        {
+          "action": "accept",
+          "byRole": "farmer",
+          "byName": "chandan",
+          "pricePerKg": 25,
+          "quantityKg": 9,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T08:15:52.287Z"
+        }
+      ],
+      "stockDeducted": true
+    },
+    {
+      "id": "req-1d5b9ed8",
+      "code": "REQ-101429",
+      "initiatedBy": "buyer",
+      "lastActionBy": "farmer",
+      "farmerId": "farmer-8c86db12",
+      "buyerId": "buyer-27057e51",
+      "cropListingId": "crop-24330b3d",
+      "requirementId": null,
+      "cropName": "Rice",
+      "quantityKg": 90,
+      "proposedPricePerKg": 43,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 15,
+      "estimatedTransportCost": 290,
+      "breakdown": {
+        "quantityKg": 90,
+        "pricePerKg": 43,
+        "cropValue": 3870,
+        "transportCost": 290,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 290,
+        "farmerEstimatedProceeds": 3870,
+        "buyerEstimatedTotal": 4160
+      },
+      "note": "",
+      "status": "completed",
+      "createdAt": "2026-12-31T08:34:09.797Z",
+      "updatedAt": "2026-12-31T09:06:28.605Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 43,
+          "quantityKg": 90,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial purchase request sent.",
+          "at": "2026-12-31T08:34:09.797Z"
+        },
+        {
+          "action": "accept",
+          "byRole": "farmer",
+          "byName": "chandan",
+          "pricePerKg": 43,
+          "quantityKg": 90,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T09:02:45.209Z"
+        },
+        {
+          "action": "complete",
+          "byRole": "farmer",
+          "byName": "chandan",
+          "pricePerKg": 43,
+          "quantityKg": 90,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T09:02:47.031Z"
+        }
+      ],
+      "stockDeducted": true,
+      "completedAt": "2026-12-31T09:02:47.031Z"
+    },
+    {
+      "id": "req-fa796904",
+      "code": "REQ-101554",
+      "initiatedBy": "buyer",
+      "lastActionBy": "farmer",
+      "farmerId": "farmer-8c86db12",
+      "buyerId": "buyer-27057e51",
+      "cropListingId": "crop-1ee6ea00",
+      "requirementId": null,
+      "cropName": "Groundnuts",
+      "quantityKg": 400,
+      "proposedPricePerKg": 70,
+      "transportArrangement": "buyer_pickup",
+      "distanceKm": 15,
+      "estimatedTransportCost": 450,
+      "breakdown": {
+        "quantityKg": 400,
+        "pricePerKg": 70,
+        "cropValue": 28000,
+        "transportCost": 450,
+        "transportArrangement": "buyer_pickup",
+        "farmerTransportShare": 0,
+        "buyerTransportShare": 450,
+        "farmerEstimatedProceeds": 28000,
+        "buyerEstimatedTotal": 28450
+      },
+      "note": "",
+      "status": "completed",
+      "createdAt": "2026-12-31T09:09:24.520Z",
+      "updatedAt": "2026-12-31T09:10:03.785Z",
+      "history": [
+        {
+          "action": "created",
+          "byRole": "buyer",
+          "byName": "ramesh",
+          "pricePerKg": 70,
+          "quantityKg": 400,
+          "transportArrangement": "buyer_pickup",
+          "note": "Initial purchase request sent.",
+          "at": "2026-12-31T09:09:24.520Z"
+        },
+        {
+          "action": "accept",
+          "byRole": "farmer",
+          "byName": "chandan",
+          "pricePerKg": 70,
+          "quantityKg": 400,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T09:10:02.034Z"
+        },
+        {
+          "action": "complete",
+          "byRole": "farmer",
+          "byName": "chandan",
+          "pricePerKg": 70,
+          "quantityKg": 400,
+          "transportArrangement": "buyer_pickup",
+          "note": "",
+          "at": "2026-12-31T09:10:03.785Z"
+        }
+      ],
+      "stockDeducted": true,
+      "completedAt": "2026-12-31T09:10:03.785Z"
+    }
+  ],
+  "messages": [
+    {
+      "id": "msg-1",
+      "requestId": "req-1",
+      "senderId": "buyer-1",
+      "senderRole": "buyer",
+      "senderName": "FreshHarvest Foods Pvt Ltd (Sample)",
+      "text": "Namaste Ramesh ji, we saw your Grade A Madanapalle tomatoes. Are they packed in plastic crates?",
+      "createdAt": "2026-12-28T10:20:00.000Z"
+    },
+    {
+      "id": "msg-2",
+      "requestId": "req-1",
+      "senderId": "farmer-1",
+      "senderRole": "farmer",
+      "senderName": "Ramesh Reddy",
+      "text": "Yes, packed in clean 25 kg crates. You can inspect at the farm before loading.",
+      "createdAt": "2026-12-28T11:05:00.000Z"
+    },
+    {
+      "id": "msg-3",
+      "requestId": "req-2",
+      "senderId": "buyer-2",
+      "senderRole": "buyer",
+      "senderName": "GreenBasket Supermarkets (Sample)",
+      "text": "We shared a counteroffer of ₹25/kg for 400 kg with shared transport. Please let us know if that works for you.",
+      "createdAt": "2026-12-29T11:32:00.000Z"
+    },
+    {
+      "id": "msg-4",
+      "requestId": "req-3",
+      "senderId": "farmer-1",
+      "senderRole": "farmer",
+      "senderName": "Ramesh Reddy",
+      "text": "Thank you for accepting. Once the truck leaves on Friday I will confirm here so we can mark it completed.",
+      "createdAt": "2026-12-28T17:10:00.000Z"
+    },
+    {
+      "id": "msg-5",
+      "requestId": "req-4",
+      "senderId": "farmer-2",
+      "senderRole": "farmer",
+      "senderName": "Lakshmi Devi",
+      "text": "Moisture is low and colour is deep red. Happy to share sample photos before pickup.",
+      "createdAt": "2026-12-29T07:50:00.000Z"
+    },
+    {
+      "id": "msg-03c7f3e8",
+      "requestId": "req-80a09992",
+      "senderId": "buyer-27057e51",
+      "senderRole": "buyer",
+      "senderName": "ramesh",
+      "text": "Heah hi",
+      "createdAt": "2026-12-31T06:15:20.722Z"
+    },
+    {
+      "id": "msg-1d4bb74b",
+      "requestId": "req-80a09992",
+      "senderId": "farmer-8c86db12",
+      "senderRole": "farmer",
+      "senderName": "chandan",
+      "text": "hello",
+      "createdAt": "2026-12-31T06:15:50.302Z"
+    },
+    {
+      "id": "msg-a5743aab",
+      "requestId": "req-9eb2f0de",
+      "senderId": "buyer-27057e51",
+      "senderRole": "buyer",
+      "senderName": "ramesh",
+      "text": "ok we like the deal",
+      "createdAt": "2026-12-31T08:00:24.767Z"
+    },
+    {
+      "id": "msg-bf287add",
+      "requestId": "req-9eb2f0de",
+      "senderId": "farmer-9e2d05f1",
+      "senderRole": "farmer",
+      "senderName": "Karthik",
+      "text": "phonepay no. 12345",
+      "createdAt": "2026-12-31T08:01:06.280Z"
+    },
+    {
+      "id": "msg-0bddc798",
+      "requestId": "req-9eb2f0de",
+      "senderId": "buyer-27057e51",
+      "senderRole": "buyer",
+      "senderName": "ramesh",
+      "text": "done",
+      "createdAt": "2026-12-31T08:03:26.351Z"
+    },
+    {
+      "id": "msg-4b7b44dc",
+      "requestId": "req-0f1e2f9c",
+      "senderId": "buyer-27057e51",
+      "senderRole": "buyer",
+      "senderName": "ramesh",
+      "text": "we are good with deal",
+      "createdAt": "2026-12-31T08:05:57.388Z"
+    },
+    {
+      "id": "msg-6b1892ce",
+      "requestId": "req-1d5b9ed8",
+      "senderId": "buyer-27057e51",
+      "senderRole": "buyer",
+      "senderName": "ramesh",
+      "text": "we have a deal for you",
+      "createdAt": "2026-12-31T09:06:28.605Z"
+    }
+  ],
+  "savedItems": [
+    {
+      "id": "save-1",
+      "userId": "farmer-1",
+      "itemType": "requirement",
+      "itemId": "reqmt-12",
+      "createdAt": "2026-12-28T12:00:00.000Z"
+    },
+    {
+      "id": "save-2",
+      "userId": "farmer-1",
+      "itemType": "requirement",
+      "itemId": "reqmt-1",
+      "createdAt": "2026-12-28T12:05:00.000Z"
+    },
+    {
+      "id": "save-3",
+      "userId": "buyer-1",
+      "itemType": "crop",
+      "itemId": "crop-10",
+      "createdAt": "2026-12-28T13:00:00.000Z"
+    },
+    {
+      "id": "save-4",
+      "userId": "buyer-1",
+      "itemType": "crop",
+      "itemId": "crop-6",
+      "createdAt": "2026-12-28T13:10:00.000Z"
+    }
+  ],
+  "notifications": [
+    {
+      "id": "notif-1",
+      "userId": "farmer-1",
+      "type": "request_accepted",
+      "title": "Request Accepted",
+      "message": "Deccan Agro Traders (Sample) accepted your selling request for 300 kg Groundnuts (REQ-1003C). Coordinate delivery and mark it completed once dispatched.",
+      "requestId": "req-3",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-28T16:40:00.000Z"
+    },
+    {
+      "id": "notif-2",
+      "userId": "farmer-1",
+      "type": "request_counteroffer",
+      "title": "Counteroffer Received",
+      "message": "GreenBasket Supermarkets (Sample) sent a counteroffer of ₹25/kg for 400 kg Tomatoes (REQ-1002B).",
+      "requestId": "req-2",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-29T11:30:00.000Z"
+    },
+    {
+      "id": "notif-3",
+      "userId": "buyer-1",
+      "type": "message",
+      "title": "New Message from Farmer",
+      "message": "Ramesh Reddy: \"Yes, packed in clean 25 kg crates. You can inspect at the farm before loading.\" (REQ-1001A)",
+      "requestId": "req-1",
+      "link": "/buyer/messages?requestId=req-1",
+      "read": false,
+      "createdAt": "2026-12-28T11:05:00.000Z"
+    },
+    {
+      "id": "notif-4",
+      "userId": "buyer-1",
+      "type": "request_new",
+      "title": "New Selling Request",
+      "message": "Lakshmi Devi sent a selling request for 600 kg Chillies at ₹158/kg (REQ-1004D).",
+      "requestId": "req-4",
+      "link": "/buyer/requests",
+      "read": false,
+      "createdAt": "2026-12-29T07:45:00.000Z"
+    },
+    {
+      "id": "notif-f3ab4053",
+      "userId": "farmer-8c86db12",
+      "type": "request_new",
+      "title": "New Purchase Request",
+      "message": "ramesh sent you a purchase request for 100 kg Tomatoes at ₹25/kg (REQ-100548).",
+      "requestId": "req-80a09992",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T06:14:43.717Z"
+    },
+    {
+      "id": "notif-ea902245",
+      "userId": "farmer-8c86db12",
+      "type": "message",
+      "title": "New Message from Buyer",
+      "message": "ramesh: \"Heah hi\" (REQ-100548)",
+      "requestId": "req-80a09992",
+      "link": "/farmer/messages?requestId=req-80a09992",
+      "read": true,
+      "createdAt": "2026-12-31T06:15:20.722Z"
+    },
+    {
+      "id": "notif-c6391454",
+      "userId": "buyer-27057e51",
+      "type": "message",
+      "title": "New Message from Farmer",
+      "message": "chandan: \"hello\" (REQ-100548)",
+      "requestId": "req-80a09992",
+      "link": "/buyer/messages?requestId=req-80a09992",
+      "read": true,
+      "createdAt": "2026-12-31T06:15:50.302Z"
+    },
+    {
+      "id": "notif-74e78c2d",
+      "userId": "buyer-27057e51",
+      "type": "request_accepted",
+      "title": "Farmer Accepted Your Request",
+      "message": "chandan accepted your request for 100 kg Tomatoes at ₹25/kg (REQ-100548). Coordinate delivery and mark it completed once done.",
+      "requestId": "req-80a09992",
+      "link": "/buyer/requests",
+      "read": true,
+      "createdAt": "2026-12-31T06:16:02.151Z"
+    },
+    {
+      "id": "notif-c2fa2398",
+      "userId": "buyer-27057e51",
+      "type": "request_completed",
+      "title": "Transaction Completed",
+      "message": "chandan marked 100 kg Tomatoes (REQ-100548) as completed. Remaining quantities have been updated.",
+      "requestId": "req-80a09992",
+      "link": "/buyer/requests",
+      "read": true,
+      "createdAt": "2026-12-31T06:16:08.598Z"
+    },
+    {
+      "id": "notif-388e37c5",
+      "userId": "buyer-27057e51",
+      "type": "request_new",
+      "title": "New Selling Request",
+      "message": "Shan sent you a selling request for 60 kg Onions at ₹27/kg (REQ-1006B5).",
+      "requestId": "req-9eed89d7",
+      "link": "/buyer/requests",
+      "read": true,
+      "createdAt": "2026-12-31T06:38:53.776Z"
+    },
+    {
+      "id": "notif-b3418237",
+      "userId": "farmer-795dc2f0",
+      "type": "request_rejected",
+      "title": "Buyer Rejected Request",
+      "message": "ramesh declined the request for 60 kg Onions (REQ-1006B5).",
+      "requestId": "req-9eed89d7",
+      "link": "/farmer/requests",
+      "read": true,
+      "createdAt": "2026-12-31T06:39:15.906Z"
+    },
+    {
+      "id": "notif-24fec032",
+      "userId": "buyer-9",
+      "type": "request_new",
+      "title": "New Selling Request",
+      "message": "Shan sent you a selling request for 60 kg Onions at ₹42/kg (REQ-1007EE).",
+      "requestId": "req-d38f7e71",
+      "link": "/buyer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T06:39:56.521Z"
+    },
+    {
+      "id": "notif-3215f8ae",
+      "userId": "buyer-27057e51",
+      "type": "request_new",
+      "title": "New Selling Request",
+      "message": "Shan sent you a selling request for 60 kg Onions at ₹27/kg (REQ-100873).",
+      "requestId": "req-7f444e56",
+      "link": "/buyer/requests",
+      "read": true,
+      "createdAt": "2026-12-31T06:59:32.039Z"
+    },
+    {
+      "id": "notif-23df5c11",
+      "userId": "farmer-171536a4",
+      "type": "request_new",
+      "title": "New Purchase Request",
+      "message": "ramesh sent you a purchase request for 50 kg Tomatoes at ₹30/kg (REQ-100934).",
+      "requestId": "req-f3d60c44",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T07:04:07.085Z"
+    },
+    {
+      "id": "notif-f32a5393",
+      "userId": "farmer-795dc2f0",
+      "type": "request_accepted",
+      "title": "Buyer Accepted Your Request",
+      "message": "ramesh accepted your request for 60 kg Onions at ₹27/kg (REQ-100873). Coordinate delivery and mark it completed once done.",
+      "requestId": "req-7f444e56",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T07:06:23.150Z"
+    },
+    {
+      "id": "notif-6ee3cdfd",
+      "userId": "farmer-795dc2f0",
+      "type": "request_completed",
+      "title": "Transaction Completed",
+      "message": "ramesh marked 60 kg Onions (REQ-100873) as completed. Remaining quantities have been updated.",
+      "requestId": "req-7f444e56",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T07:06:24.611Z"
+    },
+    {
+      "id": "notif-49687b28",
+      "userId": "buyer-27057e51",
+      "type": "request_new",
+      "title": "New Selling Request",
+      "message": "Karthik sent you a selling request for 100 kg Tomatoes at ₹27/kg (REQ-101095).",
+      "requestId": "req-9eb2f0de",
+      "link": "/buyer/requests",
+      "read": true,
+      "createdAt": "2026-12-31T07:58:17.048Z"
+    },
+    {
+      "id": "notif-bb04cf29",
+      "userId": "farmer-9e2d05f1",
+      "type": "request_accepted",
+      "title": "Buyer Accepted Your Request",
+      "message": "ramesh accepted your request for 100 kg Tomatoes at ₹27/kg (REQ-101095). Remaining quantities have been updated automatically.",
+      "requestId": "req-9eb2f0de",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T07:59:49.047Z"
+    },
+    {
+      "id": "notif-4c199a57",
+      "userId": "farmer-9e2d05f1",
+      "type": "request_completed",
+      "title": "Transaction Completed",
+      "message": "ramesh marked 100 kg Tomatoes (REQ-101095) as completed. Remaining quantities have been updated.",
+      "requestId": "req-9eb2f0de",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T07:59:50.357Z"
+    },
+    {
+      "id": "notif-914974cc",
+      "userId": "farmer-9e2d05f1",
+      "type": "message",
+      "title": "New Message from Buyer",
+      "message": "ramesh: \"ok we like the deal\" (REQ-101095)",
+      "requestId": "req-9eb2f0de",
+      "link": "/farmer/messages?requestId=req-9eb2f0de",
+      "read": true,
+      "createdAt": "2026-12-31T08:00:24.767Z"
+    },
+    {
+      "id": "notif-04a4da3e",
+      "userId": "buyer-27057e51",
+      "type": "message",
+      "title": "New Message from Farmer",
+      "message": "Karthik: \"phonepay no. 12345\" (REQ-101095)",
+      "requestId": "req-9eb2f0de",
+      "link": "/buyer/messages?requestId=req-9eb2f0de",
+      "read": true,
+      "createdAt": "2026-12-31T08:01:06.281Z"
+    },
+    {
+      "id": "notif-7f8feece",
+      "userId": "farmer-9e2d05f1",
+      "type": "message",
+      "title": "New Message from Buyer",
+      "message": "ramesh: \"done\" (REQ-101095)",
+      "requestId": "req-9eb2f0de",
+      "link": "/farmer/messages?requestId=req-9eb2f0de",
+      "read": false,
+      "createdAt": "2026-12-31T08:03:26.351Z"
+    },
+    {
+      "id": "notif-ddc37e70",
+      "userId": "farmer-8c86db12",
+      "type": "request_new",
+      "title": "New Purchase Request",
+      "message": "ramesh sent you a purchase request for 100 kg Chillies at ₹25/kg (REQ-10113F).",
+      "requestId": "req-0f1e2f9c",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T08:05:45.412Z"
+    },
+    {
+      "id": "notif-115ed29c",
+      "userId": "farmer-8c86db12",
+      "type": "message",
+      "title": "New Message from Buyer",
+      "message": "ramesh: \"we are good with deal\" (REQ-10113F)",
+      "requestId": "req-0f1e2f9c",
+      "link": "/farmer/messages?requestId=req-0f1e2f9c",
+      "read": true,
+      "createdAt": "2026-12-31T08:05:57.388Z"
+    },
+    {
+      "id": "notif-76ab6e8f",
+      "userId": "buyer-27057e51",
+      "type": "request_accepted",
+      "title": "Farmer Accepted Your Request",
+      "message": "chandan accepted your request for 100 kg Chillies at ₹25/kg (REQ-10113F). Remaining quantities have been updated automatically.",
+      "requestId": "req-0f1e2f9c",
+      "link": "/buyer/requests",
+      "read": true,
+      "createdAt": "2026-12-31T08:07:36.323Z"
+    },
+    {
+      "id": "notif-0a51abb8",
+      "userId": "farmer-8c86db12",
+      "type": "request_new",
+      "title": "New Purchase Request",
+      "message": "ramesh sent you a purchase request for 31 kg Potatoes at ₹25/kg (REQ-101277).",
+      "requestId": "req-d8e0a0a6",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T08:13:11.038Z"
+    },
+    {
+      "id": "notif-55a98ea6",
+      "userId": "buyer-27057e51",
+      "type": "request_accepted",
+      "title": "Farmer Accepted Your Request",
+      "message": "chandan accepted your request for 31 kg Potatoes at ₹25/kg (REQ-101277). Remaining quantities have been updated automatically.",
+      "requestId": "req-d8e0a0a6",
+      "link": "/buyer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T08:13:29.791Z"
+    },
+    {
+      "id": "notif-877d6270",
+      "userId": "farmer-8c86db12",
+      "type": "request_new",
+      "title": "New Purchase Request",
+      "message": "Bhaskar sent you a purchase request for 9 kg Potatoes at ₹25/kg (REQ-1013E2).",
+      "requestId": "req-3394328b",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T08:15:35.839Z"
+    },
+    {
+      "id": "notif-e128404e",
+      "userId": "buyer-46c69eac",
+      "type": "request_accepted",
+      "title": "Farmer Accepted Your Request",
+      "message": "chandan accepted your request for 9 kg Potatoes at ₹25/kg (REQ-1013E2). Remaining quantities have been updated automatically.",
+      "requestId": "req-3394328b",
+      "link": "/buyer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T08:15:52.288Z"
+    },
+    {
+      "id": "notif-ca22c174",
+      "userId": "farmer-8c86db12",
+      "type": "request_new",
+      "title": "New Purchase Request",
+      "message": "ramesh sent you a purchase request for 90 kg Rice at ₹43/kg (REQ-101429).",
+      "requestId": "req-1d5b9ed8",
+      "link": "/farmer/requests",
+      "read": true,
+      "createdAt": "2026-12-31T08:34:09.798Z"
+    },
+    {
+      "id": "notif-3cfdd61c",
+      "userId": "farmer-9e2d05f1",
+      "type": "review",
+      "title": "New 4★ Review Received",
+      "message": "ramesh rated you 4/5 for Tomatoes (REQ-101095): \"Good one\"",
+      "requestId": "req-9eb2f0de",
+      "link": "/farmer/profile",
+      "read": false,
+      "createdAt": "2026-12-31T08:34:29.936Z"
+    },
+    {
+      "id": "notif-510a6094",
+      "userId": "buyer-27057e51",
+      "type": "request_accepted",
+      "title": "Farmer Accepted Your Request",
+      "message": "chandan accepted your request for 90 kg Rice at ₹43/kg (REQ-101429). Remaining quantities have been updated automatically.",
+      "requestId": "req-1d5b9ed8",
+      "link": "/buyer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T09:02:45.210Z"
+    },
+    {
+      "id": "notif-98dad38a",
+      "userId": "buyer-27057e51",
+      "type": "request_completed",
+      "title": "Transaction Completed",
+      "message": "chandan marked 90 kg Rice (REQ-101429) as completed. Remaining quantities have been updated.",
+      "requestId": "req-1d5b9ed8",
+      "link": "/buyer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T09:02:47.031Z"
+    },
+    {
+      "id": "notif-e08baaab",
+      "userId": "buyer-27057e51",
+      "type": "review",
+      "title": "New 1★ Review Received",
+      "message": "chandan rated you 1/5 for Rice (REQ-101429): \"bad\"",
+      "requestId": "req-1d5b9ed8",
+      "link": "/buyer/profile",
+      "read": true,
+      "createdAt": "2026-12-31T09:03:38.858Z"
+    },
+    {
+      "id": "notif-5c7f5f6e",
+      "userId": "farmer-795dc2f0",
+      "type": "review",
+      "title": "New 5★ Review Received",
+      "message": "ramesh rated you 5/5 for Onions (REQ-100873): \"good\"",
+      "requestId": "req-7f444e56",
+      "link": "/farmer/profile",
+      "read": false,
+      "createdAt": "2026-12-31T09:04:45.995Z"
+    },
+    {
+      "id": "notif-c010e6c3",
+      "userId": "farmer-8c86db12",
+      "type": "message",
+      "title": "New Message from Buyer",
+      "message": "ramesh: \"we have a deal for you\" (REQ-101429)",
+      "requestId": "req-1d5b9ed8",
+      "link": "/farmer/messages?requestId=req-1d5b9ed8",
+      "read": false,
+      "createdAt": "2026-12-31T09:06:28.605Z"
+    },
+    {
+      "id": "notif-e2226df2",
+      "userId": "farmer-8c86db12",
+      "type": "request_new",
+      "title": "New Purchase Request",
+      "message": "ramesh sent you a purchase request for 400 kg Groundnuts at ₹70/kg (REQ-101554).",
+      "requestId": "req-fa796904",
+      "link": "/farmer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T09:09:24.521Z"
+    },
+    {
+      "id": "notif-0d2bc141",
+      "userId": "buyer-27057e51",
+      "type": "request_accepted",
+      "title": "Farmer Accepted Your Request",
+      "message": "chandan accepted your request for 400 kg Groundnuts at ₹70/kg (REQ-101554). Remaining quantities have been updated automatically.",
+      "requestId": "req-fa796904",
+      "link": "/buyer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T09:10:02.034Z"
+    },
+    {
+      "id": "notif-1a1a3d0d",
+      "userId": "buyer-27057e51",
+      "type": "request_completed",
+      "title": "Transaction Completed",
+      "message": "chandan marked 400 kg Groundnuts (REQ-101554) as completed. Remaining quantities have been updated.",
+      "requestId": "req-fa796904",
+      "link": "/buyer/requests",
+      "read": false,
+      "createdAt": "2026-12-31T09:10:03.785Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "requestId": "seed-done-1",
+      "reviewerId": "buyer-1",
+      "reviewerName": "FreshHarvest Foods Pvt Ltd (Sample)",
+      "reviewerRole": "buyer",
+      "revieweeId": "farmer-1",
+      "cropName": "Tomatoes",
+      "rating": 5,
+      "comment": "Very fresh Grade A tomatoes, neatly packed in crates and accurate weight at farm gate.",
+      "createdAt": "2026-12-20T10:00:00.000Z"
+    },
+    {
+      "id": "rev-2",
+      "requestId": "seed-done-2",
+      "reviewerId": "buyer-3",
+      "reviewerName": "Deccan Agro Traders (Sample)",
+      "reviewerRole": "buyer",
+      "revieweeId": "farmer-1",
+      "cropName": "Groundnuts",
+      "rating": 4,
+      "comment": "Good dry pods with low moisture. Smooth loading and polite communication.",
+      "createdAt": "2026-12-22T12:30:00.000Z"
+    },
+    {
+      "id": "rev-3",
+      "requestId": "seed-done-3",
+      "reviewerId": "farmer-1",
+      "reviewerName": "Ramesh Reddy",
+      "reviewerRole": "farmer",
+      "revieweeId": "buyer-1",
+      "cropName": "Tomatoes",
+      "rating": 5,
+      "comment": "Prompt pickup and quick payment after weighing. Very transparent buyer.",
+      "createdAt": "2026-12-21T09:15:00.000Z"
+    },
+    {
+      "id": "rev-4",
+      "requestId": "seed-done-4",
+      "reviewerId": "farmer-2",
+      "reviewerName": "Lakshmi Devi",
+      "reviewerRole": "farmer",
+      "revieweeId": "buyer-3",
+      "cropName": "Rice",
+      "rating": 4,
+      "comment": "Fair pricing and clear transport coordination. Good experience.",
+      "createdAt": "2026-12-23T14:00:00.000Z"
+    },
+    {
+      "id": "rev-5",
+      "requestId": "seed-done-5",
+      "reviewerId": "buyer-7",
+      "reviewerName": "Vizag Fresh Produce Hub (Sample)",
+      "reviewerRole": "buyer",
+      "revieweeId": "farmer-7",
+      "cropName": "Tomatoes",
+      "rating": 5,
+      "comment": "Delivered on time in Visakhapatnam. Uniform bright red tomatoes, zero spoilage.",
+      "createdAt": "2026-12-27T08:45:00.000Z"
+    },
+    {
+      "id": "rev-6",
+      "requestId": "seed-done-6",
+      "reviewerId": "farmer-7",
+      "reviewerName": "Venkatesh Naidu",
+      "reviewerRole": "farmer",
+      "revieweeId": "buyer-7",
+      "cropName": "Tomatoes",
+      "rating": 5,
+      "comment": "Trusted local Vizag buyer! Paid full amount immediately at pickup.",
+      "createdAt": "2026-12-27T11:20:00.000Z"
+    },
+    {
+      "id": "rev-7",
+      "requestId": "seed-done-7",
+      "reviewerId": "farmer-8",
+      "reviewerName": "Padma Kumari",
+      "reviewerRole": "farmer",
+      "revieweeId": "buyer-8",
+      "cropName": "Onions",
+      "rating": 4,
+      "comment": "Good communication and easy delivery in Vizianagaram.",
+      "createdAt": "2026-12-26T16:10:00.000Z"
+    },
+    {
+      "id": "rev-8",
+      "requestId": "seed-done-8",
+      "reviewerId": "buyer-8",
+      "reviewerName": "Uttarandhra Agro Foods (Sample)",
+      "reviewerRole": "buyer",
+      "revieweeId": "farmer-8",
+      "cropName": "Onions",
+      "rating": 5,
+      "comment": "Clean cured red onions packed well. Will buy again.",
+      "createdAt": "2026-12-26T17:00:00.000Z"
+    },
+    {
+      "id": "rev-971fcf23",
+      "requestId": "req-9eb2f0de",
+      "reviewerId": "buyer-27057e51",
+      "reviewerName": "ramesh",
+      "reviewerRole": "buyer",
+      "revieweeId": "farmer-9e2d05f1",
+      "cropName": "Tomatoes",
+      "rating": 4,
+      "comment": "Good one",
+      "createdAt": "2026-12-31T08:34:29.936Z"
+    },
+    {
+      "id": "rev-2bc2eb56",
+      "requestId": "req-1d5b9ed8",
+      "reviewerId": "farmer-8c86db12",
+      "reviewerName": "chandan",
+      "reviewerRole": "farmer",
+      "revieweeId": "buyer-27057e51",
+      "cropName": "Rice",
+      "rating": 1,
+      "comment": "bad",
+      "createdAt": "2026-12-31T09:03:38.858Z"
+    },
+    {
+      "id": "rev-e5f45dc4",
+      "requestId": "req-7f444e56",
+      "reviewerId": "buyer-27057e51",
+      "reviewerName": "ramesh",
+      "reviewerRole": "buyer",
+      "revieweeId": "farmer-795dc2f0",
+      "cropName": "Onions",
+      "rating": 5,
+      "comment": "good",
+      "createdAt": "2026-12-31T09:04:45.995Z"
+    }
+  ]
+}
